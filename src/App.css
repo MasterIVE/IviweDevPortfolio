@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap'); 
+
+body{
+    font-family: 'Open Sans', sans-serif;
+}
+
+.hero-image {
+  height: 80vh;
+  object-fit: cover;
+  background-size: cover;
+  background-position: center;
+  background-image: url("/images/IviweHeroSection.jpg");
+}
+
+hero-text {
+  text-align: center;
+  align-items: center; 
+  justify-content: flex-start; 
+  padding-left: 8%;
+  Color: #F7ECE1;
+}
